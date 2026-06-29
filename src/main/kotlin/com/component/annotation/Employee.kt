@@ -5,7 +5,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.stereotype.Component
 
 @Component
-@SpringBootApplication
 data class Employee(
     @Value("\${employee.default-id:101}")
     private val id: Int,
